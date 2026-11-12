@@ -222,7 +222,7 @@ const stepsByMode = {
   ],
   desktop: [
     { title:'Open the browser menu', desc:'Tap the three-dot menu in the top-right corner of Chrome.', img:'https://i.postimg.cc/7Lgtp6JF/Screenshot-2026-07-11-123142.png' },
-    { title:'Find Install page as app', desc:'Locate the Cast, Save and Share then Install page as app', img:'https://i.postimg.cc/653SytF2/image.png' },
+    { title:'Find Install page as app', desc:'Locate the Cast, Save and Share then Install page as app', img:'https://i.postimg.cc/1tk8YLZW/image.png' },
     { title:'Confirm install', desc:'Click "Install" — Foc Lock now opens as its own desktop app.', img:'https://i.postimg.cc/9fGgvMwK/Screenshot-2026-07-11-123458.png' },
   ],
 };
